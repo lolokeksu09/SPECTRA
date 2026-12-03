@@ -1,5 +1,7 @@
 # SPECTRA engineering rules
 
+Start with [REPO_MAP.md](REPO_MAP.md) to locate the relevant implementation and tests.
+
 - Scope: SPECTRA Android application only. Do not touch NOX, LocalDream, WrCommunity, or other repositories.
 - Treat `Build.MODEL`, battery, RAM, storage, and thermal signals as measured device data; don't simulate CPU/GPU sensors or FPS.
 - Missing data is `null` and displays "Недоступно", never `0` masquerading as a sensor reading.
