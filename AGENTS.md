@@ -12,6 +12,12 @@ Start with [REPO_MAP.md](REPO_MAP.md) to locate the relevant implementation and 
 - For telemetry behavior changes, test unknown and invalid sensors, missing data, and lifecycle suspend/resume.
 - Do not claim real-device tests from Compose previews or CI builds.
 
+## Ventry Engineering Protocol
+
+- Используй закреплённые [VEP delivery contract](https://github.com/lolokeksu09/ventry-engineering-architecture/blob/47bf3a1ecffc551b81b7a1c95ee11726cb6892cf/docs/AGENT-WORKFLOW.md#ventry-engineering-protocol-vep) и [критерии готовности](https://github.com/lolokeksu09/ventry-engineering-architecture/blob/47bf3a1ecffc551b81b7a1c95ee11726cb6892cf/docs/QUALITY-GATES.md#vep-patch-completion-and-self-correction). Существующий Workflow Standard v1.3 и TESTING-LEVELS.md сохраняют проектные ограничения и уровни проверок.
+- Один ответственный процесс на этап, необходимые профильные навыки, цельный функциональный патч и исправление причины ошибки в том же PR. Фиксируй реально использованные навыки, точный SHA, критерии, доказательства и открытые проверки. Не дублируй CI и инструкции. Не меняй достоверность телеметрии, разрешения, подпись или пользовательские данные. Ссылка не подтверждает автоматическую активацию навыков.
+- Merge в main запускает существующую публикацию APK; документационная правка сама по себе не разрешает такой выпуск. До слияния отдельно сверяй разрешение владельца.
+
 ## Workflow Standard v1.3 — интеграция
 
 - Перед многокомпонентной правкой проверь [PROJECT.md](PROJECT.md), исходный код и CI; не путай утверждённые решения и предположения.
